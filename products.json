@@ -1,0 +1,18 @@
+[
+  {
+    "id": "sg001",
+    "name": "SG-Alpha Pro",
+    "price": "18,000円",
+    "image": "images/alpha.jpg",
+    "description": "軽量で加速力を最大化した次世代スパイク。人工芝・土対応モデル。",
+    "sizes": ["24.5", "25.0", "25.5", "26.0", "26.5", "27.0"]
+  },
+  {
+    "id": "sg002",
+    "name": "SG-Blaze Elite",
+    "price": "20,800円",
+    "image": "images/blaze.jpg",
+    "description": "爆発的なスプリント性能を備えたトップレンジモデル。",
+    "sizes": ["24.5", "25.0", "26.0", "27.0"]
+  }
+]

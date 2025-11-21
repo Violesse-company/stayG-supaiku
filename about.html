@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>私たちについて StayG</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="product_detail.css" />
+    <style>
+        /* Aboutページ専用スタイル */
+        .about-container {
+            max-width: 1000px;
+            margin: 80px auto;
+            padding: 0 20px;
+            text-align: center;
+        }
+
+        .about-title {
+            font-size: 2.5rem;
+            font-weight: 800;
+            background: linear-gradient(90deg, #0af, #0ff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 40px;
+        }
+
+        .about-text {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: rgba(255, 255, 255, 0.85);
+            margin-bottom: 30px;
+        }
+
+        .about-image {
+            width: 100%;
+            max-width: 600px;
+            margin: 40px auto;
+            border-radius: 16px;
+            box-shadow: 0 20px 40px rgba(0, 255, 255, 0.2);
+            transition: transform 0.4s ease;
+        }
+
+        .about-image:hover {
+            transform: scale(1.05);
+        }
+
+        @media (max-width: 768px) {
+            .about-title {
+                font-size: 2rem;
+            }
+
+            .about-text {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+<header class="header">
+    <a href="index.html" class="logo">StayG</a> <!-- ここをリンクに変更 -->
+
+    <nav class="nav">
+        <ul>
+            <li><a href="index.html">ホーム</a></li>
+            <li><a href="product.html">スパイク</a></li>
+            <li><a href="about.html">私たちについて</a></li>
+        </ul>
+    </nav>
+</header>
+
+    <!-- Aboutページメイン -->
+    <section class="about-container">
+        <h1 class="about-title">私たちについて</h1>
+        <p class="about-text">
+            StayGは、アスリート向けの高性能スパイクを提供するブランドです。
+            最新技術を取り入れた軽量設計と耐久性で、あらゆる競技のパフォーマンスを最大化します。
+        </p>
+        <p class="about-text">
+            私たちは「最高の一歩を、すべてのアスリートに」という理念のもと、
+            デザインと機能性の両立を追求しています。
+        </p>
+        <img class="about-image" src="about_image.jpg" alt="StayGについてのイメージ" />
+    </section>
+
+    <!-- フッター -->
+    <footer class="footer">
+        <p>© 2025 StayG. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,165 @@
+/* 全体 */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #0d0d0d, #1a1a1a);
+  color: #f5f5f5;
+  line-height: 1.6;
+  transition: background 0.3s ease;
+}
+
+/* コンテナ */
+.product-detail-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0; /* 横の隙間を完全に消す */
+  padding: 50px 40px;
+  max-width: 1200px;
+  margin: auto;
+  background: rgba(255, 255, 255, 0.02);
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7);
+}
+
+/* 左カラム：製品画像 */
+.product-image {
+  flex: 1 1 45%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  perspective: 1000px;
+}
+
+.product-image img {
+  width: 100%;
+  max-width: 510px;
+  border-radius: 16px;
+  box-shadow: 0 20px 40px rgba(0, 255, 255, 0.2);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.product-image img:hover {
+  transform: scale(1.05) rotateY(5deg);
+  box-shadow: 0 30px 60px rgba(0, 255, 255, 0.4);
+}
+
+/* 右カラム：製品情報 */
+.product-info {
+  flex: 1 1 45%;
+}
+
+.product-title {
+  font-size: 2.2rem;
+  margin-bottom: 15px;
+  letter-spacing: 1.5px;
+  font-weight: 800;
+  background: linear-gradient(90deg, #0af, #0ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.product-price {
+  font-size: 1.7rem;
+  color: #0ff;
+  margin-bottom: 25px;
+  font-weight: bold;
+  text-shadow: 0 0 10px rgba(0, 255, 255, 0.5);
+}
+
+/* 説明文 */
+.product-description {
+  margin-bottom: 30px;
+  line-height: 1.8;
+  opacity: 0.85;
+  font-size: 1rem;
+}
+
+/* サイズ選択 */
+.size-select {
+  margin-bottom: 30px;
+}
+
+.size-select label {
+  font-size: 1rem;
+  margin-right: 12px;
+}
+
+.size-select select {
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: none;
+  font-size: 1rem;
+  background: #111;
+  color: #0ff;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.size-select select:hover {
+  background: #222;
+  color: #0af;
+}
+
+/* 購入ボタン */
+.buy-btn {
+  display: inline-block;
+  padding: 16px 32px;
+  background: linear-gradient(135deg, #0af, #0ff);
+  color: #000;
+  font-weight: 700;
+  border-radius: 12px;
+  text-decoration: none;
+  box-shadow: 0 6px 20px rgba(0, 255, 255, 0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.buy-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 30px rgba(0, 255, 255, 0.5);
+}
+
+/* レスポンシブ */
+@media (max-width: 768px) {
+  .product-detail-container {
+    flex-direction: column;
+    text-align: center;
+    padding: 40px 20px;
+  }
+  
+  .product-info {
+    padding: 0;
+  }
+  
+  .product-title {
+    font-size: 2rem;
+  }
+  
+  .product-price {
+    font-size: 1.5rem;
+  }
+  .spec-box ul {
+  list-style: none; /* デフォルトの●を消す */
+  padding: 0;
+  margin: 0;
+}
+
+.spec-box ul li {
+  margin-bottom: 8px; /* 項目間の余白 */
+}
+
+.logo {
+    font-size: 2rem;
+    font-weight: bold;
+    background: linear-gradient(90deg, #0ff, #08f, #0af);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: gradientShift 3s infinite linear;
+}
+
+@keyframes gradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+}
